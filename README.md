@@ -1,4 +1,4 @@
-# Hi, I'm Nino Najafli 👋
+# Hi, I'm Nigar Najafli 👋
 
 **OSCP & OSWE certified security engineer** — application security, penetration testing, and LLM security. M.S. in Information Security, Carnegie Mellon University.
 
